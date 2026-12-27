@@ -1,0 +1,9 @@
+*.exe
+*.pdb
+*.obj
+*.o
+*.res
+.zig-cache/
+zig-out/
+.vs/
+Thumbs.db
